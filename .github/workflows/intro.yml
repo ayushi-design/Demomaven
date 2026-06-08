@@ -1,1 +1,25 @@
+name: A basic flow with 2 jobs concurrency: 
+on: push
+jobs:
+ job1:
+   name: first job to run
+   runs-on: ubuntu-latest
+   steps:
+     - name: step one
+       uses: actions/checkout@v4
+     - name: step two
+       uses: ls -l
+     - name: step three
+       uses: pwd
 
+
+  job2:
+     name: Second job to run
+     runs-on : Windows-latest
+     steps:
+        - name: step one of job2
+          uses: actions/checkout@v4
+        - name: step two of job2
+          uses: pwd
+
+     
